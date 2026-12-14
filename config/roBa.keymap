@@ -33,6 +33,7 @@
             key-positions = <21 20>;
             timeout-ms = <0>;
             require-prior-idle-ms = <0>;
+            layers = <0>;
         };
     };
 
